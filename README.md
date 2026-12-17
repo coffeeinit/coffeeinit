@@ -7,20 +7,30 @@
 </p>
 
 
-<p align="center"><b>Reuse what's proven. Understand the system. Build what's missing.</b><br>
-Founder of <a href="https://blacklovertech.in">BlackLoverTech</a> · 3000+ boards shipped · 12 startups · 20+ clients</p>
+<p align="center"><b>Reuse what is proven. Build what is missing.</b><br>
+Founder of <a href="https://blacklovertech.in">BlackLoverTech</a></p>
+
+## Services
+
+- **Technical lead:** I plan your technology and help you hire.
+- **Servers:** I set up and run Linux servers and databases.
+- **Software:** I build web apps and backends.
+- **Devices:** I connect hardware to the cloud.
+- **Business tools:** I set up Odoo, Frappe and Zoho.
 
 ## `cat ~/.stack`
 
 <p align="center">
   <b>Main stack</b><br>
-  <img src="https://skillicons.dev/icons?i=rust,go,zig,laravel,php,c,lua&perline=7" alt="Rust, Go, Zig, Laravel, PHP, C, Lua" />
+  <img src="https://skillicons.dev/icons?i=rust,go,python,php,laravel,c,zig,lua&perline=8" alt="Rust, Go, Python, PHP, Laravel, C, Zig, Lua" />
 </p>
 <p align="center">
   <b>Infrastructure &amp; data</b><br>
-  <img src="https://skillicons.dev/icons?i=linux,nix,docker,aws,postgres,redis,bash,git&perline=8" alt="Linux, Nix, Docker, AWS, Postgres, Redis, Bash, Git" /><br><br>
+  <img src="https://skillicons.dev/icons?i=linux,nix,docker,kubernetes,aws,postgres,mysql,redis,firebase,bash,git&perline=8" alt="Linux, Nix, Docker, Kubernetes, AWS, Postgres, MySQL, Redis, Firebase, Bash, Git" /><br>
+  Firecracker · gRPC<br><br>
   <b>Also use</b><br>
-  <img src="https://skillicons.dev/icons?i=python,ts,vue,prometheus,grafana&perline=5" alt="Python, TypeScript, Vue, Prometheus, Grafana" />
+  <img src="https://skillicons.dev/icons?i=ts,js,vue,vite,actix,prometheus,grafana&perline=7" alt="TypeScript, JavaScript, Vue, Vite, Actix, Prometheus, Grafana" /><br>
+  Axum · Dhall · Role-based access control
 </p>
 
 ## `ls ~/work`
@@ -45,24 +55,11 @@ Founder of <a href="https://blacklovertech.in">BlackLoverTech</a> · 3000+ board
 
 ## `cat ~/principles`
 
-> "I was interested in doing it, there was an opportunity, so I just did it." — Barbara Liskov
-
-- **Open source first.** Prefer transparent, auditable software and open standards.
-- **Simplicity over complexity.** Build the smallest architecture that solves the problem well.
-- **Proven over fashionable.** Choose mature tools and validated approaches over novelty without evidence.
-- **Understand the stack.** Learn how systems work beneath their abstractions.
-- **Own the critical path.** Implement core components when control, security, or performance justifies the cost.
-- **Measure before optimizing.** Use profiling, benchmarks, and repeatable tests.
-
-## `man services`
-
-| If you need…                              | I can…                                                                    |
-| ----------------------------------------- | ------------------------------------------------------------------------- |
-| a technical lead without a full hire      | act as fractional CTO: roadmap, hiring bar, build-vs-buy decisions        |
-| infrastructure that stops paging you      | design and run Linux/Nix hosts, microVMs, Postgres, Redis, observability  |
-| a fast backend or a solid web app         | build it in Rust, Go or Laravel/PHP, with load numbers, not adjectives    |
-| hardware that talks to software           | take IoT and embedded work from C/Lua firmware to the cloud               |
-| ERP/CRM that fits the business            | integrate and extend Odoo, Frappe and Zoho                                |
+- **Open source first.** Use open software and open standards.
+- **Keep it simple.** Build the smallest system that solves the problem.
+- **Use proven tools.** Select new tools only with evidence.
+- **Understand the system.** Learn how it works.
+- **Measure first.** Test before you optimize.
 
 ## `tail ~/writing`
 
@@ -74,21 +71,15 @@ Founder of <a href="https://blacklovertech.in">BlackLoverTech</a> · 3000+ board
 
 → [all posts on Medium](https://blacklovertech.medium.com)
 
-## `top -l`
-
-<p><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=coffeeinit&layout=compact&hide_border=true&bg_color=00000000&langs_count=7&title_color=58a6ff&text_color=c9d1d9">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coffeeinit&layout=compact&hide_border=true&bg_color=00000000&langs_count=7&title_color=0969da&text_color=24292f" alt="Most used languages"></picture></p>
-
 ## `ssh jana`
 
 <p>
-  <a href="mailto:contact@blacklovertech.in"><img src="https://img.shields.io/badge/Email-contact@blacklovertech.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://blacklovertech.in"><img src="https://img.shields.io/badge/Website-blacklovertech.in-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
-  <a href="https://linkedin.com/in/blacklovertech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/blacklovertech"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://wa.me/+919994714078"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://blacklovertech.medium.com"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="mailto:contact@blacklovertech.in">Email</a> ·
+  <a href="https://blacklovertech.in">Website</a> ·
+  <a href="https://linkedin.com/in/blacklovertech">LinkedIn</a> ·
+  <a href="https://x.com/blacklovertech">X</a> ·
+  <a href="https://wa.me/919994714078">WhatsApp</a> ·
+  <a href="https://blacklovertech.medium.com">Medium</a>
 </p>
 
-<sub>Project cards and language stats are live; everything else is plain Markdown.</sub>
+<sub>Project cards are live; everything else is plain Markdown.</sub>
