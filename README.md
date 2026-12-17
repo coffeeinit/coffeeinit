@@ -6,6 +6,7 @@
   </picture>
 </p>
 
+
 <p align="center"><b>Reuse what's proven. Understand the system. Build what's missing.</b><br>
 Founder of <a href="https://blacklovertech.in">BlackLoverTech</a> · 3000+ boards shipped · 12 startups · 20+ clients</p>
 
