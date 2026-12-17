@@ -42,6 +42,17 @@ Founder of <a href="https://blacklovertech.in">BlackLoverTech</a> · 3000+ board
   </tr>
 </table>
 
+## `cat ~/principles`
+
+> "I was interested in doing it, there was an opportunity, so I just did it." — Barbara Liskov
+
+- **Open source first.** Prefer transparent, auditable software and open standards.
+- **Simplicity over complexity.** Build the smallest architecture that solves the problem well.
+- **Proven over fashionable.** Choose mature tools and validated approaches over novelty without evidence.
+- **Understand the stack.** Learn how systems work beneath their abstractions.
+- **Own the critical path.** Implement core components when control, security, or performance justifies the cost.
+- **Measure before optimizing.** Use profiling, benchmarks, and repeatable tests.
+
 ## `man services`
 
 | If you need…                              | I can…                                                                    |
